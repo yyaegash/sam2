@@ -1,0 +1,4 @@
+Pathologie,Faible,Modere,Eleve,Explication_Modere,Explication_Eleve
+Pathologie A,0,5,10,"Risque cardio modéré : surveillance renforcée.","Risque cardio élevé : évaluation prioritaire et bilan urgent."
+Pathologie B,0,7,12,"Risque diabète modéré : optimiser hygiène de vie + bilan.","Risque diabète élevé : contrôle rapide, adapter traitement."
+Pathologie C,0,4,8,"Risque dépression modéré : dépistage approfondi.","Risque dépression élevé : alerter immédiatement le psychiatre."

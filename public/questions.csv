@@ -1,0 +1,22 @@
+ID,Question,Type,Options,Condition,Poids_Cardio,Poids_Diabete,Poids_Depression
+Q1,Fumez-vous ?,Oui/Non,Oui;Non,-,Oui=3|Non=0,Oui=1|Non=0,Oui=0|Non=0
+Q21,Combien de par jour ?,Numérique,,Q1=Oui,Valeur>15=3|Valeur>5=2|Sinon=0,Valeur>15=2|Sinon=0,Valeur>15=1|Sinon=0
+Q2,Consommez-vous de l’alcool régulièrement ?,Oui/Non,Oui;Non,-,Oui=2|Non=0,Oui=1|Non=0,Oui=0|Non=0
+Q3,Pratiquez-vous une activité physique régulière ?,Oui/Non,Oui;Non,-,Oui=0|Non=2,Oui=0|Non=1,Oui=0|Non=1
+Q4,Âge,Numérique,,-,Valeur>65=4|Sinon=0,Valeur>50=2|Sinon=0,Valeur>70=3|Sinon=0
+Q5,IMC (Indice de Masse Corporelle),Numérique,,-,Valeur>30=3|Sinon=0,Valeur>28=2|Sinon=0,Valeur>35=1|Sinon=0
+Q6,Avez-vous des antécédents familiaux de diabète ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=3|Non=0,Oui=0|Non=0
+Q7,Avez-vous déjà eu un infarctus ou AVC ?,Oui/Non,Oui;Non,-,Oui=5|Non=0,Oui=1|Non=0,Oui=0|Non=0
+Q8,Souffrez-vous d’hypertension artérielle ?,Oui/Non,Oui;Non,-,Oui=3|Non=0,Oui=1|Non=0,Oui=0|Non=0
+Q9,Avez-vous un taux de cholestérol élevé ?,Oui/Non,Oui;Non,-,Oui=2|Non=0,Oui=1|Non=0,Oui=0|Non=0
+Q10,Suivez-vous un traitement pour le diabète ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=4|Non=0,Oui=0|Non=0
+Q11,Êtes-vous souvent fatigué(e) ?,Oui/Non,Oui;Non,-,Oui=1|Non=0,Oui=1|Non=0,Oui=2|Non=0
+Q12,Avez-vous déjà été diagnostiqué(e) dépressif(ve) ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=0|Non=0,Oui=5|Non=0
+Q13,Avez-vous des troubles du sommeil ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=1|Non=0,Oui=2|Non=0
+Q14,Avez-vous une alimentation équilibrée ?,Oui/Non,Oui;Non,-,Oui=0|Non=2,Oui=0|Non=2,Oui=0|Non=1
+Q15,Avez-vous des douleurs thoraciques à l’effort ?,Oui/Non,Oui;Non,-,Oui=4|Non=0,Oui=0|Non=0,Oui=0|Non=0
+Q16,Avez-vous une glycémie à jeun supérieure à 1,26 g/L ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=4|Non=0,Oui=0|Non=0
+Q17,Avez-vous déjà eu des idées suicidaires ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=0|Non=0,Oui=5|Non=0
+Q18,Vous sentez-vous souvent stressé(e) ?,Oui/Non,Oui;Non,-,Oui=1|Non=0,Oui=1|Non=0,Oui=2|Non=0
+Q19,Êtes-vous sédentaire (travail assis, peu d’activité) ?,Oui/Non,Oui;Non,-,Oui=2|Non=0,Oui=1|Non=0,Oui=1|Non=0
+Q20,Êtes-vous isolé(e) socialement ?,Oui/Non,Oui;Non,-,Oui=0|Non=0,Oui=0|Non=0,Oui=3|Non=0
